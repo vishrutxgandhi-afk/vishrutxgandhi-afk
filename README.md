@@ -85,6 +85,7 @@ My long-term interests include:
 - Contributing to research and projects with meaningful scientific and technological impact.
 
 ## 🤝 Let's Connect
+https://www.linkedin.com/in/vishrutvgandhi/
 
 I'm always interested in connecting with curious minds, developers, researchers, innovators, and people working on ambitious ideas.
 
